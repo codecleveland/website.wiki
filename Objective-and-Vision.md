@@ -6,18 +6,7 @@
 
 rae.krantz: no, that is too narrow of a goal; that may be a result, but is not the goal in and of itself
 
-[1:09] 
-No!!!!!!!!
-
-
-[1:09] 
-The last thing Cleveland needs is another meetup
-
-
-although I am sure we will meetup :slightly_smiling_face:
-
-
-[1:09] 
+No! The last thing Cleveland needs is another meetup (although I am sure we will meetup :slightly_smiling_face:)
 The only structure the cleveland tech scene actually has is this slack channel
 
 
