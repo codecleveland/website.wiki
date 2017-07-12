@@ -38,3 +38,6 @@ I think NEO is a good constraint
 Launch League has been attempting to do this for a while in Akron. We now have 5 meetups in Akron that are all under the same umbrella. We actually have the organizers of those meetings meet quarterly just to talk through successes and failures, potential improvements, etc. I think it's been going really well for us in Akron. Our scenario consisted of a lot less traffic of course and less meetups that were competing so it naturally fit.
  
 I always think more organizer conversations are better. I've seen days in this tech Slack where people are advertising different meetups for the same day, those collisions hurt attendance quite a bit in the more broad meetups
+
+
+joefiorini To me the tech community means more than just programmers; it’s anyone involved in the business of technology (which typically means software, but _could_ mean hardware as well)
