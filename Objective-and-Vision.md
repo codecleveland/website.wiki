@@ -41,3 +41,5 @@ I always think more organizer conversations are better. I've seen days in this t
 
 
 joefiorini To me the tech community means more than just programmers; it’s anyone involved in the business of technology (which typically means software, but _could_ mean hardware as well)
+
+rae: i’m a bit tired of the assumption that tech === startups, fwiw
